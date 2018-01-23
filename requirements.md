@@ -1,0 +1,24 @@
+# Ingyen sör, örök élet!!444!
+
+### Feladatbeadás
+* Leírás
+* File feltöltés
+* Határidő (ez után nem lehet beadni csak büntipontért)
+
+### Statisztika
+* Képzésalkalmak nyilvántartása
+* Résztvevők nyilvántartása
+* Megjegyzés
+* Házi eredmények
+
+### AuthSCH
+> Ez egy kesz modul csak be kell rakni a projektbe.
+
+### Jelentkezés
+* Kérdőív
+* Preferált kör
+* Lejelentkezés ha meggondolja magát
+
+### Tartalom kezelés
+* Képfeltöltés
+* Macskás videók: pl.: https://www.youtube.com/watch?v=hY7m5jjJ9mM
