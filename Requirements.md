@@ -1,4 +1,9 @@
 # Ingyen sör, örök élet!!444!
+### Szerepkörök
+* admin
+* képző
+* képződő
+
 ### Hírek
 * Hír készítés, szerkesztés
 * Hír publikáció és vissza vonás
@@ -15,8 +20,6 @@
 * Házi eredmények
 
 ### AuthSCH
-> Ez egy kesz modul csak be kell rakni a projektbe.
-
 ### Jelentkezés
 * Kérdőív
 * Preferált kör
