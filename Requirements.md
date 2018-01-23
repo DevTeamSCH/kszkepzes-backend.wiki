@@ -1,4 +1,7 @@
 # Ingyen sör, örök élet!!444!
+### Hírek
+* Hír készítés, szerkesztés
+* Hír publikáció és vissza vonás
 
 ### Feladatbeadás
 * Leírás
