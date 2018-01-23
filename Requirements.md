@@ -17,6 +17,8 @@
 ### Jelentkezés
 * Kérdőív
 * Preferált kör
+* Motivációs levél
+* Szakmai teszt (lehet hard kódolt is)
 * Lejelentkezés ha meggondolja magát
 
 ### Tartalom kezelés
