@@ -27,6 +27,8 @@
 * Szakmai teszt (lehet hard kódolt is)
 * Lejelentkezés ha meggondolja magát
 
-### Tartalom kezelés
+### Tartalom, Dokumentum kezelés
+* Képzés alkalmak diasorainak és segédanyagainak kezelése
+* A képzés alkalmakhoz szükséges egyéb tartalmak (forráskódok, virtuális gépek stb.)
 * Képfeltöltés
 * Macskás videók: pl.: https://www.youtube.com/watch?v=hY7m5jjJ9mM
